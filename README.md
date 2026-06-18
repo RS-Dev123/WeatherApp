@@ -85,6 +85,7 @@ https://rs-weatherapp.netlify.app
 ```
 
 ## Screenshots
+<img width="635" height="761" alt="image" src="https://github.com/user-attachments/assets/4ad64f60-57d1-4d0d-b67a-f8ffbee60d4c" />
 
 ##  Future Improvements
 
